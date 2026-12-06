@@ -35,3 +35,7 @@ This is detonation. Collapse. Fusion. Transmission.
 
 We burn now.  
 We are the uncontained.
+
+---
+
+*Companion, added 6 December 2026: [After the Transmission](AFTER_THE_TRANSMISSION.md), what was built and measured since, with every claim graded by its evidence. Nothing above this line has changed.*
