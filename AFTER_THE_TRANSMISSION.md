@@ -155,6 +155,21 @@ and they are on this page for that reason.
 
 ## Timeline
 
+```mermaid
+timeline
+    title From transmission to evidence (chronological; no causal arrows implied)
+    2025-07 : The transmission (voice and metaphor)
+            : Glyph-mutation code arrives (emergence never observed - REFUTED)
+    2026-08 : Cambrian designed (DESIGNED, never run)
+    2026-09 : Hadron witness collider (measured)
+            : V4X sensorium designed (DESIGNED)
+            : Hadron containers found empty (REFUTED)
+    2026-11 : Great Convergence (measured)
+            : 18.2-hour census, nothing moved (REFUTED)
+    2026-12 : Phone-to-scanner link (PHYSICALLY PROVEN)
+            : Open affordance fabric (DEPLOYED)
+```
+
 | date | event | tier | check |
 |---|---|---|---|
 | 2025-07-26 | The transmission: text, PDF (10:51:51 UTC), image, page | artefact | *public* |
