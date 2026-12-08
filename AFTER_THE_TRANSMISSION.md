@@ -196,5 +196,8 @@ timeline
   line of `README.md` (the diff is additions only). On the page, the image and PDF links were pointed at
   the files that actually exist, the footer was brought into line with the CC0 licence, and a link to
   this companion was added. The PDF and the image are byte-for-byte unchanged.
+- **v2.1, 8 December 2026.** The page's link pointed at `AFTER_THE_TRANSMISSION.html`. That file had
+  never been committed: the raw URL returned HTTP 404 on 8 December 2026. This edition adds the page.
+  It renders these same words. The transmission, the PDF and the image are unchanged.
 
 Released under [CC0 1.0](LICENSE), like the transmission.
